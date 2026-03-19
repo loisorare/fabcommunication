@@ -1,0 +1,58 @@
+nav img {
+    border-radius: 8px;
+}
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mon site</title>
+
+    <style>
+        body {
+            margin: 0;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+    </style>
+</head>
+
+
+<nav>
+    <h2>FAB COMMUNICATION</h2>
+    <div>
+        <a href="index.html">Accueil</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</nav>
+#datetime {
+    background: #020617;
+    color: #38bdf8;
+    font-weight: bold;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+<script>
+function updateDateTime() {
+    let now = new Date();
+
+    let date = now.toLocaleDateString('fr-FR', {
+        weekday: 'long',
+        year: 'numeric',
+        month: 'long',
+        day: 'numeric'
+    });
+
+    let time = now.toLocaleTimeString('fr-FR');
+
+    document.getElementById("datetime").innerHTML =
+        "📅 " + date + " | ⏰ " + time;
+}
+
+// mettre à jour chaque seconde
+setInterval(updateDateTime, 1000);
+
+// lancer immédiatement
+updateDateTime();
+</script>

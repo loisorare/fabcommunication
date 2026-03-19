@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nos Services - FAB COMMUNICATION</title>
+    <link rel="stylesheet" href="styles.css"/>
+    <link rel="icon" href="img/logo.ico"/>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", sans-serif;
+        background: linear-gradient(135deg, #020617, #0f172a);
+        color: white;
+      }
+
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background: #020617;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        padding: 15px 20px;
+      }
+
+      header {
+        text-align: center;
+        padding: 40px 20px;
+        background: #020617;
+      }
+
+      header h1 {
+        color: #38bdf8;
+        margin-bottom: 10px;
+      }
+
+      .container {
+        max-width: 1200px;
+        margin: auto;
+        padding: 40px 20px;
+      }
+
+      .services {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+      }
+
+      .card {
+        background: rgba(255, 255, 255, 0.05);
+        padding: 25px;
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        box-shadow: 0 0 15px rgba(0, 0, 0, 0.4);
+        transition: 0.3s;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+      }
+
+      .card h3 {
+        color: #38bdf8;
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 10px 15px;
+        border-radius: 8px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+      }
+
+      .whatsapp {
+        background: #25d366;
+      }
+      .call {
+        background: #3b82f6;
+      }
+
+      footer {
+        text-align: center;
+        padding: 20px;
+        background: #020617;
+        margin-top: 40px;
+      }
+
+      .floating-whatsapp {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: #25d366;
+        color: white;
+        padding: 15px;
+        border-radius: 50%;
+        text-decoration: none;
+        font-size: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <div style="display: flex; align-items: center">
+          <img src="img/logo.png" alt="Logo FAB" style="height: 40px; margin-right: 10px" />
+          <h2>FAB COMMUNICATION</h2>
+        </div>
+        <div>
+          <a href="index.html">Accueil</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </nav>
+      
+      <h1>Nos Services</h1>
+      <p>Solutions professionnelles</p>
+    </header>
+
+    <div class="container">
+      <div class="services">
+        <div class="card">
+          <h3>📶 Installation Wi-Fi</h3>
+          <p>Installation complète de réseaux Wi-Fi pour maisons, entreprises et zones publiques.</p>
+          <a href="https://wa.me/2250503043710" class="btn whatsapp">Demander</a>
+        </div>
+
+        <div class="card">
+          <h3>🌐 Configuration MikroTik</h3>
+          <p>Configuration hotspot, gestion utilisateurs, limitation de débit et sécurité réseau.</p>
+          <a href="https://wa.me/2250503043710" class="btn whatsapp">Configurer</a>
+        </div>
+
+        <div class="card">
+          <h3>💳 Vente de codes Wi-Fi</h3>
+          <p>Création et vente de codes d’accès internet pour clients (hotspot professionnel).</p>
+          <a href="https://wa.me/2250503043710" class="btn whatsapp">Acheter</a>
+        </div>
+
+        <div class="card">
+          <h3>🔧 Maintenance réseau</h3>
+          <p>Réparation, optimisation et entretien de vos installations réseau.</p>
+          <a href="tel:0503043710" class="btn call">Appeler</a>
+        </div>
+
+        <div class="card">
+          <h3>🎥 Vidéosurveillance</h3>
+          <p>Installation de caméras de sécurité avec accès à distance.</p>
+          <a href="https://wa.me/2250503043710" class="btn whatsapp">Installer</a>
+        </div>
+
+        <div class="card">
+          <h3>🖥️ Services informatiques</h3>
+          <p>Configuration PC, logiciels, dépannage et assistance technique.</p>
+          <a href="tel:0503043710" class="btn call">Assistance</a>
+        </div>
+
+        <div class="card">
+          <h3>📡 Fournisseur Internet</h3>
+          <p>Mise en place de solutions internet pour particuliers et entreprises.</p>
+          <a href="https://wa.me/2250503043710" class="btn whatsapp">Souscrire</a>
+        </div>
+
+        <div class="card">
+          <h3>🌍 Création de sites web</h3>
+          <p>Création de sites modernes pour entreprises (HTML, design pro, WhatsApp intégré).</p>
+          <a href="https://wa.me/2250503043710" class="btn whatsapp">Créer</a>
+        </div>
+      </div>
+    </div>
+
+    <footer>
+      <p>© 2026 FAB Communication - Tous droits réservés</p>
+    </footer>
+
+    <a href="https://wa.me/2250503043710" class="floating-whatsapp">💬</a>
+  </body>
+</html>
